@@ -633,7 +633,7 @@ Returns `true` if the sun angle matches according to the selected comparison ope
 
 Sun angle readings are rounded to the nearest 5 degrees.
 
-Note that this condition alone can not be used to distinguish day from night since the (invisible) sun travels across the sky during nighttime as well (seems to be the source of moonlight). If necessary, include the 'Is daytime' condition in your expression.
+Note that this condition alone can not be used to distinguish day from night since the (invisible) sun travels across the sky during nighttime as well (seems to be the source of moonlight). If necessary, include the [Is daytime](#is-daytime) condition in your expression.
 
 ### Options:
 * `Absolute`: match against an absolute value of the current sun angle.
