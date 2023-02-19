@@ -14,12 +14,11 @@ Conditions in the list are evaluated top-to-bottom. Unlike the [Creation Kit](ht
 * `OR` - Next item on the list is not evaluated if the result is `true`. This is the default operator.
 * `NOT` - Reverses the result (`true` => `false`, `false` => `true`). 
 
-
 ***
 
 For example, conditions on the list in the image below are evaluated as `((A AND B) OR (C AND D))`.
 
-![](https://i.imgur.com/CPy1DLf.png)
+![](https://user-images.githubusercontent.com/66538381/219951110-0134ea7d-56b0-4349-be84-4edbd5cf00e2.png)
 
 # Primary condition items
 
