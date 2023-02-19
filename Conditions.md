@@ -98,11 +98,11 @@ Returns `true` if all defined additional parameters are satisfied or if no addit
 Returns `true` if all defined additional parameters are satisfied or if no additional parameters are defined. 
 
 ### Additional parameters
-* [!] `Form`: Actor must have the specified ActorBase.
-* [!] `Keyword`: Actor's ActorBase must have the specified keyword.
+* [!] `Form`: Actor must have the specified base form.
+* [!] `Keyword`: Actor's base form must have the specified keyword.
 
 ### Options
-* `Match template if temporary`: Match `Form` against the first non-temporary template in the chain if ActorBase is a temporary form.
+* `Match template if temporary`: Match `Form` against the first non-temporary template in the chain if the base form is a temporary form.
 
 ***
 
@@ -181,7 +181,7 @@ Returns `true` if the global variable specified by `Form` matches according to t
 Returns `true` if the actor is riding a mount and all defined additional parameters are satisfied.
 
 ### Additional parameters
-* [!] `Form`: Mounted actor must have the specified ActorBase.
+* [!] `Form`: Mounted actor must have the specified base form.
 * [!] `Keyword`: Mounted actor must have the specified keyword.
 * [!] `Race`: Mounted actor must have the specified race.
 * `Is horse`: Mounted actor must be a horse.
@@ -192,7 +192,7 @@ Returns `true` if the actor is riding a mount and all defined additional paramet
 Returns `true` if the actor a mount ridden by another actor and all additional parameters are satisfied.
 
 ### Additional parameters
-* [!] `Form`: Mounting actor must have the specified ActorBase.
+* [!] `Form`: Mounting actor must have the specified base form.
 * [!] `Keyword`: Mounting actor must have the specified keyword.
 * [!] `Race`: Mounting actor must have the specified race.
 
@@ -261,7 +261,7 @@ Returns `true` if the chosen IED variable from a specified source matches accord
   * `Any`: Any actor.
   * `Self`: Actor on which the condition is running.
   * `Actor`: Actor specified by the `Form` parameter.
-  * `NPC`: Any actor that has ActorBase specified by the `Form` parameter.
+  * `NPC`: Any actor that has the base form specified by the `Form` parameter.
   * `Race`: Any actor that has race specified by the `Form` parameter.
   * `Player horse`: Last ridden player horse.
   * `Mounted actor`: Actor which is mounted by the actor on which the condition is running.
@@ -289,6 +289,364 @@ Returns `true` if the actor is in a cell and all defined additional parameters a
 ### Additional parameters
 * [!] `Form`: Cell must match the specified form.
 * [!] `Is interior`: Cell must be an interior cell.
-* [!] `Public cell`: Cell must flagged as a public area.
+* [!] `Public cell`: Cell must be flagged as a public area.
 
+# Extra condition items
 
+## Actor value
+Returns `true` if the actor value specified by the `Value` parameter matches according to the selected comparison operator and value.
+
+### Primary parameter
+* `Value`: The actor value to match against.
+
+***
+
+## Angry with player
+Returns `true` if the actor is not player and has the `Angry with player` flag set.
+
+***
+
+## Angry with player
+Returns `true` if the actor has the `In bleedout animation flag` flag set.
+
+***
+
+## Bribed by player
+Returns `true` if the actor is not player and has the `Bribed by player` flag set.
+
+***
+
+## Can dual wield
+Returns `true` if the actor can dual wield one-handed weapons, according to race and combat style data. Always true for player.
+
+***
+
+## NPC class
+Returns `true` if the actor has a class set and all defined additional parameters are satisfied. 
+
+### Additional parameters
+* [!] `Form`: Class must match the specified form.
+
+***
+
+## Combat style
+Returns `true` if the actor has a combat style set and all defined additional parameters are satisfied. 
+
+### Additional parameters
+* [!] `Form`: Combat style must match the specified form.
+
+***
+
+## Day of the week
+Returns `true` if day of the week matches the value specified by `Day`.
+
+### Primary parameter
+* `Day`: Day of the week value to match.
+
+***
+
+## Essential
+Returns `true` if the actor's base form is flagged as essential.
+
+***
+
+## Humanoid skeleton
+Returns `true` if the actor has a humanoid skeleton, determined by the skeleton signature.
+
+Vanilla/XPMSSE default, beast and child skeletons are considered humanoid.
+
+***
+
+## In combat
+Returns `true` if the actor is in combat.
+
+***
+
+## In dialogue
+Returns `true` if the actor is the player and is in dialogue with a NPC or if the actor is a NPC and is in dialogue with the player.
+
+Never returns true if the actor is a NPC and is conversing with another NPC.
+
+***
+
+## In first person
+Returns `true` if the actor is the player and is currently in first person mode.
+
+***
+
+## In interior cell
+Returns `true` if the actor is in an interior cell.
+
+***
+
+## In killmove
+Returns `true` if the actor is in a killmove.
+
+***
+
+## In merchant faction
+Returns `true` if the actor is in a merchant faction with rank greater than -1.
+
+***
+
+## In owned cell
+Returns `true` if the actor is currently in an owned cell.
+
+This condition only tests for presence of an owner form, it doesn't matter which form that is.
+
+***
+
+## In player enemy faction
+Returns `true` if the actor is in a faction with rank greater than -1 that has the `Player is enemy` flag set.
+
+***
+
+## In public cell
+Returns `true` if the actor is currently in a cell flagged as public.
+
+***
+
+## In water
+Returns `true` if the actor is in water.
+
+***
+
+## Is arrested
+Returns `true` if the actor is currently under arrest.
+
+***
+
+## Is cell owner
+Returns `true` if the actor is the cell owner or a member of the faction that owns the cell with rank > -1.
+
+***
+
+## Is child
+Returns `true` if the actor is flagged as a child.
+
+***
+
+## Is commanded
+Returns `true` if the actor is a commanded actor.
+
+***
+
+## Is daytime
+Returns `true` if the sun is at or above the horizon (at -90 - +90 degree angle during day hours).
+
+***
+
+## Is dead
+Returns `true` if the actor is dead.
+
+***
+
+## Is female
+Returns `true` if the actor's sex is female.
+
+***
+
+## Is flying
+Returns `true` if the actor is currently flying.
+
+***
+
+## Is guard
+Returns `true` if the actor is flagged as a guard.
+
+***
+
+## Is horse
+Returns `true` if the actor has the `Horse` keyword.
+
+***
+
+## Is invulnerable
+Returns `true` if the actor is flagged as invulnerable.
+
+***
+
+## Is laying down
+Returns `true` if the actor is occupying a bed or laydown marker.
+
+***
+
+## Is mount
+Returns `true` if the actor is a mount.
+
+***
+
+## Is riding mount
+Returns `true` if the actor is riding a mount.
+
+***
+
+## Is NPC cell owner
+Returns `true` if the actor's base form is the owner of the cell that actor is currently occupying.
+
+***
+
+## Is mount ridden
+Returns `true` if the actor as a mount and currently being ridden.
+
+***
+
+## Is player
+Returns `true` if the actor is the player.
+
+***
+
+## Is player's last ridden horse
+Returns `true` if the actor is the horse which the player last rode.
+
+***
+
+## Is player teammate
+Returns `true` if the actor is flagged as the player's teammate.
+
+***
+
+## Is sneaking
+Returns `true` if the actor is sneaking.
+
+***
+
+## Is summonable.
+Returns `true` if the actor is a summonable actor.
+
+***
+
+## Is unconscious
+Returns `true` if the actor's current life state is unconscious.
+
+***
+
+## Is unique
+Returns `true` if the actor is an unique actor.
+
+***
+
+## Keybind toggled on 
+Returns `true` if the keybind specified by the `ID` parameter is currently toggled on (state == 1)
+
+### Primary parameter
+* `ID`: the keybind string ID to check.
+
+***
+
+## Level
+Returns `true` if the actor's level matches according to the selected comparison operator and value.
+
+***
+
+## Life state
+Returns `true` if the actor's life state matches the specified `State`.
+
+***
+
+### Primary parameter
+* `State`: the life state to match.
+
+***
+
+## Node monitor
+Returns `true` if the result from the node monitor entry specified by `ID` is true (ie if the node is present).
+
+### Primary parameter
+* `ID`: The node monitor ID to check.
+
+***
+
+## Paralyzed
+Returns `true` if the actor is currently paralyzed.
+
+***
+
+## Protected
+Returns `true` if the actor is flagged as protected.
+
+***
+
+## Random percent
+Has a `Percent` chance of returning `true`.
+
+Note that the generated random decimal against which `Percent` is compared is semipersistent. This is to avoid the condition flapping from `true` to `false` too often. The decimal will clear when the internal actor state is reset (ie when actor's 3D is reloaded, on a ninode update, etc..). Set ClearPlayerRandomPercentContainerOnSceneMove in the ini to clear it on the player each time you move into a different worldspace or interior cell.
+
+### Primary parameter
+* `Percent`: probability of the condition succeeding.
+
+***
+
+## Shout/power equipped
+Returns `true` if a shout or power is equipped and all defined parameters are satisfied.
+
+### Additional parameters
+* [!] `Form`: Equipped shout or power must be the specified form.
+
+***
+
+## SDS shield on back enabled
+Returns `true` if the actor has shield-on-back enabled in Simple Dual Sheath.
+
+***
+
+## Sitting
+Returns `true` if the actor is sitting.
+
+***
+
+## Is sleeping
+Returns `true` if the actor is sleeping.
+
+***
+
+## Sun angle
+Returns `true` if the sun angle matches according to the selected comparison operator and value.
+
++90 = lowest point (end night, begin day)  
+0 = highest point (middle of the day/night)  
+-90 = lowest point (end day, begin night)  
+
+Sun angle readings are rounded to the nearest 5 degrees.
+
+Note that this condition alone can not be used to distinguish day from night since the (invisible) sun travels across the sky during nighttime as well (seems to be the source of moonlight). If necessary, include the 'Is daytime' condition in your expression.
+
+### Options:
+* `Absolute`: match against an absolute value of the current sun angle.
+
+***
+
+## Swimming
+Returns `true` if the actor is currently swimming.
+
+***
+
+## Time of day
+Returns `true` if any of the values selected under `Flags` match the current time of day (per climate data).
+
+### Primary parameters
+* `Flags`: Time of day values to match.
+
+***
+
+## Tresspassing
+Returns `true` if the actor is currently tresspassing.
+
+***
+
+## Underwater
+Returns `true` if the actor is underwater.
+
+***
+
+## Weapon drawn
+Returns `true` if the actor has its hands drawn.
+
+Doesn't actually matter what it has equipped in hand.
+
+***
+
+## XP32 skeleton
+Returns `true` if an XP32 skeleton is detected on the actor.
+
+Signatures are used to identify the skeleton.
