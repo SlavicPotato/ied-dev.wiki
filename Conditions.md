@@ -24,7 +24,7 @@ For example, conditions on the list in the image below are evaluated as `((A AND
 # Primary condition items
 
 ## Type
-Returns `true` if an item of a particular type is either equipped or displayed in the selected `Slot` (left/right hand disambiguation), depending on `Match` parameters, and all defined additional parameters are satisfied.
+Returns `true` if an item of a particular type is either equipped or displayed in the selected `Slot` (left/right hand can be matched separately), depending on `Match` parameters, and all defined additional parameters are satisfied.
 
 ### Primary parameter
 * `Slot`
