@@ -48,7 +48,7 @@ Unticking both `Equipped` and `Displayed` match parameters enables inventory pre
 
 ### Additional parameters
 * [!] `Keyword`: Form must have the specified keyword.
-* `Count` (presence mode only): If ticked, inventory item count must match according to the selected comparison operator and value. If unticked, the item must be present in the inventory (count must be greater than 0).
+* `Count` (_**not available in Gear nodes view**_): If ticked, inventory item count must match according to the selected comparison operator and value. If unticked, the item must be present in the inventory (count must be greater than 0). **Only available in presence mode.**
 
 ### Options
 * `Match`: `Equipped` (`Or`) `Displayed` (Any/This) - information about these parameters is available via the in-game tooltip.
@@ -224,16 +224,7 @@ Returns `true` if an idle is playing on the actor and all defined additional par
 
 ***
 
-## Skeleton signature
-Returns `true` if the selected parameter is satisfied.
-
-### Primary parameters
-* `ID`: Skeleton must have the specified ID. The ID is defined as NiIntegerExtraData in the mesh.
-* `Signature`: Skeleton must have the specified signature. The signature is a fnv1a hash generated internally by IED from various data found on the skeleton. You can find it for any loaded skeleton mesh by using the skeleton explorer tool built into the plugin (Tools->Diagnostics menu).
-
-***
-
-## Skeleton signature
+## Skeleton
 Returns `true` if the selected parameter is satisfied.
 
 ### Primary parameters
