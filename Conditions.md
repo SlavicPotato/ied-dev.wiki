@@ -296,7 +296,7 @@ Returns `true` if the actor is in a cell and all defined additional parameters a
 ## Group
 A special condition item used for expression grouping.
 
-See [Evaluation](##evaluation).
+See [Evaluation](##Evaluation).
 
 # Extra condition items
 
