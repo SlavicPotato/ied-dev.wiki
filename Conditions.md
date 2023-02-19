@@ -56,7 +56,7 @@ Unticking both `Equipped` and `Displayed` match parameters enables inventory pre
 ***
 
 ## Keyword
-Returns `true` if a form with the specified `Keyword` is either equipped, displayed or present in the inventory, depending on `Match` parameters, and all defined additional parameters are satisfied. 
+Returns `true` if a form with the specified `Keyword` is either equipped, displayed or present in the inventory, depending on `Match` parameters. 
 
 Unticking both `Equipped` and `Displayed` match parameters enables inventory presence testing.
 
