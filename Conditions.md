@@ -256,6 +256,8 @@ Returns `true` if and active effect is running on the actor and all defined addi
 ## Variable
 Returns `true` if the chosen IED variable from a specified source matches according to the selected comparison operator and value. Always returns `false` if the variable doesn't exist.
 
+**_Unavailable on variable conditions_**
+
 ### Primary parameters
 * `Source`: The actor(s) from which the variable will be sourced:
   * `Any`: Any actor.
@@ -290,6 +292,11 @@ Returns `true` if the actor is in a cell and all defined additional parameters a
 * [!] `Form`: Cell must match the specified form.
 * [!] `Is interior`: Cell must be an interior cell.
 * [!] `Public cell`: Cell must be flagged as a public area.
+
+## Group
+A special condition item used for expression grouping.
+
+See [Evaluation](##evaluation).
 
 # Extra condition items
 
