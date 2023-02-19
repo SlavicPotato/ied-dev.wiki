@@ -189,7 +189,7 @@ Returns `true` if the actor is riding a mount and all defined additional paramet
 ***
 
 ## Ridden
-Returns `true` if the actor is a ridden mount all additional parameters are satisfied.
+Returns `true` if the actor a mount ridden by another actor and all additional parameters are satisfied.
 
 ### Additional parameters
 * [!] `Form`: Mounting actor must have the specified ActorBase.
@@ -236,13 +236,16 @@ Returns `true` if the selected parameter is satisfied.
 ## Faction
 Returns `true` if the actor is in the specified faction and all defined additional parameters are satisfied. 
 
+### Primary parameter
+* `Form`: The faction form.
+
 ### Additional parameters
 * [!] `Rank`: Actor's rank in the specified faction must match according to the selected comparison operator and value.
 
 ***
 
 ## Effect
-Returns `true` if all defined additional parameters are satisfied. 
+Returns `true` if and active effect is running on the actor and all defined additional parameters are satisfied. 
 
 ### Additional parameters
 * [!] `Form`: Actor must have the specified active effect.
@@ -271,6 +274,9 @@ Returns `true` if the chosen IED variable from a specified source matches accord
 
 ## Perk
 Returns `true` if the actor has the specified perk and all defined additional parameters are satisfied. 
+
+### Primary parameter
+* `Form`: The perk form.
 
 ### Additional parameters
 * [!] `Rank`: Actor's perk rank must match according to the selected comparison operator and value.
