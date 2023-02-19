@@ -308,7 +308,7 @@ This condition drives IED's dynamic offset functionality. Gear nodes may have co
 * `Biped`: Unless this set to 'None', it searches the `Node` hierarchy for the geometry node found in the specified biped slot. If a geometry node cannot be retrieved from the biped slot for any reason, the condition returns `false`.
 
 ### Options
-* [!] `Ignore scabbards`: Don't count scabbard nodes as visible geometry. Scabbard nodes are detected by name ('Scb' and 'ScbLeft').
+* `Ignore scabbards`: Don't count scabbard nodes as visible geometry. Scabbard nodes are detected by name ('Scb' and 'ScbLeft').
 
 
 ## Group
