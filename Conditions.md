@@ -624,7 +624,7 @@ Returns `true` if the actor is currently swimming.
 ## Time of day
 Returns `true` if any of the values selected under `Flags` match the current time of day (per climate data).
 
-### Primary parameters
+### Primary parameter
 * `Flags`: Time of day values to match.
 
 ***
