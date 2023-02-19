@@ -566,8 +566,6 @@ Returns `true` if the actor's level matches according to the selected comparison
 ## Life state
 Returns `true` if the actor's life state matches the specified `State`.
 
-***
-
 ### Primary parameter
 * `State`: the life state to match.
 
