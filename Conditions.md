@@ -1,7 +1,7 @@
 
 # Condition list
 
-Holds a set of [condition items](#condition-items) and provides an interface to add, remove, copy, paste, edit and reorder them. The list itself and individual condition items are controlled via context menus, accessible by clicking on the right arrow button in the tree header above the list and next to the condition item. Up/down arrows inside the list are used to reorder items. The condition parameter editor is accessible by clicking anywhere 
+Holds a set of [condition items](#primary-condition-items) and provides an interface to add, remove, copy, paste, edit and reorder them. The list itself and individual condition items are controlled via context menus, accessible by clicking on the right arrow button in the tree header above the list and next to the condition item. Up/down arrows inside the list are used to reorder items. The condition parameter editor is accessible by clicking anywhere 
 inside the `Edit` table cell. Condition items can be grouped. See below for available [Logical operators](#logical-operators).
 
 ## Evaluation
