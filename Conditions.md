@@ -306,7 +306,7 @@ Returns `true` if the actor is not player and has the `Angry with player` flag s
 
 ***
 
-## Angry with player
+## Bleeding out
 Returns `true` if the actor has the `In bleedout animation flag` flag set.
 
 ***
