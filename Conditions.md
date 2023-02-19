@@ -592,7 +592,7 @@ Returns `true` if the actor is flagged as protected.
 ## Random percent
 Has a `Percent` chance of returning `true`.
 
-Note that the generated random decimal against which `Percent` is compared is semipersistent. This is to avoid the condition flapping from `true` to `false` too often. The decimal will clear when the internal actor state is reset (ie when actor's 3D is reloaded, on a ninode update, etc..). Set ClearPlayerRandomPercentContainerOnSceneMove in the ini to clear it on the player each time you move into a different worldspace or interior cell.
+Note that the generated random decimal against which `Percent` is compared is semi-persistent. This is to avoid the condition flapping from `true` to `false` too often. The decimal will clear when the internal actor state is reset (ie when actor's 3D is reloaded, on a ninode update, etc..). Set ClearPlayerRandomPercentContainerOnSceneMove in the ini to clear it on the player each time you move into a different worldspace or interior cell.
 
 ### Primary parameter
 * `Percent`: probability of the condition succeeding.
