@@ -293,8 +293,26 @@ Returns `true` if the actor is in a cell and all defined additional parameters a
 * [!] `Is interior`: Cell must be an interior cell.
 * [!] `Public cell`: Cell must be flagged as a public area.
 
+
+## Node
+Returns `true` if the CME node specified by the `Node` parameter has a node with visible geometry or anywhere below its hierarchy. Returns `false` if the node doesn't exist.
+
+**_Only available for offsets under the Gear nodes view!_**
+
+This condition drives IED's dynamic offset functionality. Gear nodes may have conditional offsets configured to reposition based on **geometry detetected on other gear nodes**, not based on what's equipped. 
+
+### Primary parameter
+* `Node`: The CME node to look under.
+
+### Additional parameters
+* [!] `Biped`: Unless this set to 'None', it searches the `Node` hierarchy for the geometry node found in the specified biped slot. If a geometry node cannot be retrieved from the biped slot for any reason, the condition returns `false`.
+
+### Options
+* [!] `Ignore scabbards`: Don't count scabbard nodes as visible geometry. Scabbard nodes are detected by name ('Scb' and 'ScbLeft').
+
+
 ## Group
-A special condition item used for expression grouping.
+A special condition item used to group expressions.
 
 See [Evaluation](#Evaluation).
 
