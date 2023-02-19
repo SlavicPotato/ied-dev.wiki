@@ -118,7 +118,7 @@ Returns `true` if all additional parameters are satisfied or if no additional pa
 ***
 
 ## Furniture
-Returns `true` if the actor is currently occupying furniture and all additional parameters are satisfied.
+Returns `true` if the actor is currently occupying furniture and all defined additional parameters are satisfied.
 
 ### Additional parameters
 * [!] `Form`: Actor must be occupying the specified furniture.
@@ -152,7 +152,7 @@ Returns `true` if the actor is currently in a worldspace and all defined additio
 ***
 
 ## Package
-Returns `true` if the actor is currently running a package and all additional parameters are satisfied.
+Returns `true` if the actor is currently running a package and all defined additional parameters are satisfied.
 
 ### Additional parameters
 * [!] `Form`: Actor must be running the specified package.
@@ -217,7 +217,7 @@ WARNING: Don't use the `Displayed` parameter on conditions added to equipment di
 ***
 
 ## Idle
-Returns `true` if an idle is playing on the actor and all additional parameters are satisfied.
+Returns `true` if an idle is playing on the actor and all defined additional parameters are satisfied.
 
 ### Additional parameters
 * [!] `Form`: The idle must be the specified form.
