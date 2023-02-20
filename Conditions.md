@@ -458,7 +458,7 @@ Returns `true` if the actor is a commanded actor.
 
 ***
 
-## Is daytime
+## Is sun above horizon
 Returns `true` if the sun is at or above the horizon (at -90 - +90 degree angle during day hours).
 
 ***
@@ -484,7 +484,7 @@ Returns `true` if the actor is flagged as a guard.
 ***
 
 ## Is horse
-Returns `true` if the actor has the `Horse` keyword.
+Returns `true` if the actor has the `ActorTypeHorse` keyword.
 
 ***
 
@@ -642,7 +642,7 @@ Returns `true` if the sun angle matches according to the selected comparison ope
 
 Sun angle readings are rounded to the nearest 5 degrees.
 
-Note that this condition alone can not be used to distinguish day from night since the (invisible) sun travels across the sky during nighttime as well (seems to be the source of moonlight). If necessary, include the [Is daytime](#is-daytime) condition in your expression.
+Note that this condition alone can not be used to distinguish day from night since the (invisible) sun travels across the sky during nighttime as well (seems to be the source of moonlight). If necessary, include the [Is Sun above horizon](#is-sun-above-horizon) condition in your expression.
 
 ### Options
 * `Absolute`: match against an absolute value of the current sun angle.
