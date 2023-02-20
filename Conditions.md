@@ -188,7 +188,7 @@ Returns `true` if the actor is riding a mount and all defined additional paramet
 ***
 
 ## Ridden
-Returns `true` if the actor a mount ridden by another actor and all additional parameters are satisfied.
+Returns `true` if the actor is a mount ridden by another actor and all additional parameters are satisfied.
 
 ### Additional parameters
 * [!] `Form`: Mounting actor must have the specified base form.
@@ -644,7 +644,7 @@ Sun angle readings are rounded to the nearest 5 degrees.
 
 Note that this condition alone can not be used to distinguish day from night since the (invisible) sun travels across the sky during nighttime as well (seems to be the source of moonlight). If necessary, include the [Is daytime](#is-daytime) condition in your expression.
 
-### Options:
+### Options
 * `Absolute`: match against an absolute value of the current sun angle.
 
 ***
