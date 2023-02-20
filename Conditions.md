@@ -293,6 +293,7 @@ Returns `true` if the actor is in a cell and all defined additional parameters a
 * [!] `Is interior`: Cell must be an interior cell.
 * [!] `Public cell`: Cell must be flagged as a public area.
 
+***
 
 ## Node
 Returns `true` if the CME node specified by the `Node` parameter has a node with visible geometry anywhere below its hierarchy. Returns `false` if the CME node doesn't exist.
