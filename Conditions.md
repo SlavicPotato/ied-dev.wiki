@@ -289,6 +289,7 @@ Returns `true` if the actor is in a cell and all defined additional parameters a
 
 ### Additional parameters
 * [!] `Form`: Cell must match the specified form.
+* [!] `LTI flags`: Cell must have atleast one of the specified lighting template inheritance flags set. This parameter is ignored if no flags are set.
 * [!] `Is interior`: Cell must be an interior cell.
 * [!] `Public cell`: Cell must be flagged as a public area.
 
@@ -568,6 +569,14 @@ Returns `true` if the actor's life state matches the specified `State`.
 
 ### Primary parameter
 * `State`: the life state to match.
+
+***
+
+## Lighting template
+Returns `true` if a lighting template is active and all defined additional parameters are satisfied. 
+
+### Additional parameters
+* [!] `Form`: Lighting template must match the specified form.
 
 ***
 
