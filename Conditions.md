@@ -311,6 +311,7 @@ This condition drives IED's dynamic offset functionality. Gear nodes may have co
 ### Options
 * `Ignore scabbards`: Don't count scabbard nodes as visible geometry. Scabbard nodes are detected by name ('Scb' and 'ScbLeft').
 
+***
 
 ## Group
 A special condition item used to group expressions.
