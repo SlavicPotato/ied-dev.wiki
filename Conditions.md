@@ -389,6 +389,21 @@ Returns `true` if the actor is in combat.
 
 ***
 
+## In dark area
+Returns `true` if the actor is in a worldspace or interior cell with low ambient lighting.
+
+Ambient light level is read from sky data in exteriors and interior cells with sky lighting enabled.
+
+In interior cells _without_ sky lighting, the light level is read from either (in order of priority):
+
+1. The room's lighting template if actor is the player and currently within the bounds of a room marker
+2. The cell's lighting template if the ambient color inheritance flag is set
+3. Interior cell data
+
+Note: `fTorchLightLevelNight` game setting that defines the ambient light level threshold below which NPCs in exteriors equip torches at night also affects this condition.
+
+***
+
 ## In dialogue
 Returns `true` if the actor is the player and is in dialogue with a NPC or if the actor is a NPC and is in dialogue with the player.
 
