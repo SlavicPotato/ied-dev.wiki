@@ -296,7 +296,7 @@ Returns `true` if the actor is in a cell and all defined additional parameters a
 ***
 
 ## Node
-Returns `true` if the CME node specified by the `Node` parameter has a node with visible geometry anywhere below its hierarchy. Returns `false` if the CME node doesn't exist.
+Returns `true` if the CME node specified by the `Node` parameter has a visible geometry node anywhere below its hierarchy. Returns `false` if the CME node doesn't exist.
 
 **_Only available for offsets under the Gear nodes view!_**
 
