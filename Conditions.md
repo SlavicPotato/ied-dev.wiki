@@ -400,7 +400,7 @@ In interior cells _without_ sky lighting, the light level is read from either (i
 2. The cell's lighting template if the ambient color inheritance flag is set
 3. Interior cell data
 
-Note: `fTorchLightLevelNight` game setting that defines the ambient light level threshold below which NPCs in exteriors equip torches at night also affects this condition.
+Note: `fTorchLightLevelNight` game setting, that defines the ambient light level threshold below which NPCs in exteriors equip torches at night, also affects this condition.
 
 ***
 
