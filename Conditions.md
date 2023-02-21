@@ -405,9 +405,9 @@ Note: `fTorchLightLevelNight` game setting that defines the ambient light level 
 ***
 
 ## In dialogue
-Returns `true` if the actor is the player and is in dialogue with a NPC or if the actor is a NPC and is in dialogue with the player.
+Returns `true` if the actor is the player and is in dialogue with an NPC or if the actor is an NPC and is in dialogue with the player.
 
-Never returns true if the actor is a NPC and is conversing with another NPC.
+Never returns true if the actor is an NPC and is conversing with another NPC.
 
 ***
 
