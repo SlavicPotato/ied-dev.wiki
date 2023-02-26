@@ -292,6 +292,7 @@ Returns `true` if the actor is in a cell and all defined additional parameters a
 * [!] `LTI flags`: Cell must have atleast one of the specified lighting template inheritance flags set. This parameter is ignored if no flags are set.
 * [!] `Is interior`: Cell must be an interior cell.
 * [!] `Public cell`: Cell must be flagged as a public area.
+* [!] `Uses sky lighting`: Cell must have `Show sky` and `Uses sky lighting` flags set.
 
 ***
 
@@ -400,7 +401,7 @@ In interior cells _without_ sky lighting, the light level is read from either (i
 2. The cell's lighting template if the ambient color inheritance flag is set
 3. Interior cell data
 
-Note: `fTorchLightLevelNight` game setting, that defines the ambient light level threshold below which NPCs in exteriors equip torches at night, also affects this condition.
+Note: the `fTorchLightLevelNight` game setting that defines the ambient light level threshold below which NPCs in exteriors equip torches at night also affects this condition. Interior ambient light level threshold can be changed by adjusting `Miscellaneous:InteriorAmbientLightThreshold` in the plugin INI.
 
 ***
 
@@ -440,6 +441,13 @@ This condition only tests for presence of an owner form, it doesn't matter which
 
 ## In player enemy faction
 Returns `true` if the actor is in a faction with rank greater than -1 that has the `Player is enemy` flag set.
+
+***
+
+## Interior ambient light level
+Returns `true` if the interior ambient light level matches according to the selected comparison operator and value.
+
+Note that if the actor is in an exterior cell, an interior cell with sky lighting or if ambient color data cannot be retrieved, the light level reading returns a negative value. Otherwise, the returned value is positive.
 
 ***
 
