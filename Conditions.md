@@ -576,11 +576,12 @@ Returns `true` if the actor is an unique actor.
 
 ***
 
-## Keybind toggled on 
-Returns `true` if the keybind specified by the `ID` parameter is currently toggled on (state == 1)
+## Keybind
+Returns `true` if the current keybind state specified by the `ID` parameter matches according to the selected comparison operator and value.
 
-### Primary parameter
-* `ID`: the keybind string ID to check.
+### Primary parameters
+* `State`: the keybind state to match.
+* `ID`: the keybind string ID from which the state is read.
 
 ***
 
