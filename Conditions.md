@@ -10,8 +10,8 @@ Conditions in the list are evaluated top-to-bottom. Unlike the [Creation Kit](ht
 
 ### Logical operators
 
-* `AND` - Next item on the list is not evaluated if the result is `false`.
-* `OR` - Next item on the list is not evaluated if the result is `true`. This is the default operator.
+* `AND` - Next item is not evaluated if the result is `false`.
+* `OR` - Next item is not evaluated if the result is `true`. This is the default operator.
 * `NOT` - Reverses the result (`true` => `false`, `false` => `true`). 
 
 ***
