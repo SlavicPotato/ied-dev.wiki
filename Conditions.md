@@ -31,9 +31,9 @@ Returns `true` if an item of a particular type is either equipped or displayed i
 ### Additional parameters
 * [!] `Form`: Slot must contain the specified form.
 * [!] `Keyword`: Atleast one form must have the specified keyword.
+* [!] `Is bolt`: `Slot` must be set to `Ammo` and a bolt quiver must be either equipped or displayed, depending on `Match` options.
 
 ### Options
-* [!] `Is bolt`: `Slot` must be set to `Ammo` and a bolt quiver must be either equipped or displayed, depending on `Match` options.
 * `Match`: `Equipped` (`Or`) `Displayed` (Any/This) - information about these parameters is available via the in-game tooltip.
 
 ***
