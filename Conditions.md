@@ -6,7 +6,7 @@ inside the `Edit` table cell. Condition items can be grouped. See below for avai
 
 ## Evaluation
 
-Conditions in the list are evaluated top-to-bottom. Unlike the [Creation Kit](https://www.creationkit.com/index.php?title=Category:Conditions), IED has no evaluation order of precedence that is dependent on logical operators - grouping must be used to form complex expressions. 
+Conditions on the list are evaluated top-to-bottom. Unlike the [Creation Kit](https://www.creationkit.com/index.php?title=Category:Conditions), IED has no evaluation order of precedence that is dependent on logical operators - grouping must be used to form complex expressions. 
 
 ### Logical operators
 
