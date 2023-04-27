@@ -533,12 +533,12 @@ Returns `true` if the actor is riding a mount.
 ***
 
 ## Is NPC cell owner
-Returns `true` if the actor's base form is the owner of the cell that actor is currently occupying.
+Returns `true` if the actor's base form is the owner of the cell it is currently occupying.
 
 ***
 
 ## Is mount ridden
-Returns `true` if the actor as a mount and currently being ridden.
+Returns `true` if the actor is a mount and currently being ridden.
 
 ***
 
@@ -553,7 +553,7 @@ Returns `true` if the actor is the horse which the player last rode.
 ***
 
 ## Is player teammate
-Returns `true` if the actor is flagged as the player's teammate.
+Returns `true` if the actor is flagged as a player's teammate.
 
 ***
 
@@ -631,7 +631,7 @@ Has a `Percent` chance of returning `true`.
 Note that the generated random decimal against which `Percent` is compared is semi-persistent. This is to avoid the condition flapping from `true` to `false` too often. The decimal will clear when the internal actor state is reset (ie when actor's 3D is reloaded, on a ninode update, etc..). Set ClearPlayerRandomPercentContainerOnSceneMove in the ini to clear it on the player each time you move into a different worldspace or interior cell.
 
 ### Primary parameter
-* `Percent`: probability of the condition succeeding.
+* `Percent`: probability of the condition returning `true`.
 
 ***
 
@@ -694,6 +694,11 @@ Returns `true` if the actor is currently tresspassing.
 
 ## Underwater
 Returns `true` if the actor is underwater.
+
+***
+
+## Waiting for player
+Returns `true` if the actor is a NPC and has `WaitingForPlayer` actor value set to 1.0.
 
 ***
 
