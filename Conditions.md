@@ -33,6 +33,7 @@ Returns `true` if an item of a particular type is either equipped or displayed i
 * [!] `Keyword`: Atleast one form must have the specified keyword.
 
 ### Options
+* [!] `Is bolt`: `Slot` must be set to `Ammo` and a bolt quiver must be either equipped or displayed, depending on `Match` options.
 * `Match`: `Equipped` (`Or`) `Displayed` (Any/This) - information about these parameters is available via the in-game tooltip.
 
 ***
@@ -109,7 +110,7 @@ Returns `true` if all defined additional parameters are satisfied or if no addit
 Returns `true` if all additional parameters are satisfied or if no additional parameters are defined.
 
 ### Additional parameters
-* [!] `Form`: Actor must have the specifiedrace.
+* [!] `Form`: Actor must have the specified race.
 * [!] `Keyword`: Actor's race must have the specified keyword.
 * [!] `Is playable`: Actor's race must be playable.
 * [!] `Is child`: Actor's race must be a child race.
