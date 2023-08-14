@@ -75,6 +75,7 @@ Returns `true` if an item is detected in the right or left (if `Left` is ticked)
 * `Form`
 * `Keyword`
 * `Equip slot`: The form must have this equip slot configured.
+* `Type`: The form must be of this type.
 
 ### Options
 * `Left`: Check the left hand slot.
