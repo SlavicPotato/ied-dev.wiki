@@ -68,6 +68,19 @@ Unticking both `Equipped` and `Displayed` match parameters enables inventory pre
 
 ***
 
+## Hand
+Returns `true` if an item is detected in the right or left (if `Left` is ticked) hand and all defined additional parameters are satisfied.
+
+### Additional parameters
+* `Form`
+* `Keyword`
+* `Equip slot`: The form must have this equip slot configured.
+
+### Options
+* `Left`: Check the left hand slot.
+
+***
+
 ## Biped
 Returns `true` if the specified `Biped` slot is occupied and all defined additional parameters are satisfied. 
 
